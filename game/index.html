@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Comet Auction — outbid the sky, keep your nerve</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars"></canvas>
+<main id="stage">
+  <header id="topbar">
+    <div class="brand">✦ THE COMET AUCTION</div>
+    <div id="lot-label">Lot 1</div>
+    <div id="sound-hint">M sound · H help</div>
+  </header>
+
+  <section id="table">
+    <div id="rival-zone" class="zone">
+      <div class="portrait" id="rival-portrait"></div>
+      <div class="zone-main">
+        <div class="zone-head">
+          <span id="rival-name" class="who">The Collector</span>
+          <span id="rival-score" class="score-ribbon rival">0 / 30</span>
+          <span id="rival-bank" class="bank"></span>
+        </div>
+        <div id="rival-hand" class="hand rival-hand"></div>
+      </div>
+    </div>
+
+    <div id="centre">
+      <div id="rival-commit" class="commit-slot"></div>
+      <div id="shard-slot"></div>
+      <div id="player-commit" class="commit-slot"></div>
+    </div>
+
+    <div id="message" role="status">Choose a bid card.</div>
+
+    <div id="player-zone" class="zone">
+      <div class="portrait" id="player-portrait"></div>
+      <div class="zone-main">
+        <div class="zone-head">
+          <span class="who">You, the Sky-Bidder</span>
+          <span id="player-score" class="score-ribbon player">0 / 30</span>
+          <span id="player-bank" class="bank"></span>
+        </div>
+        <div id="player-hand" class="hand player-hand"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="overlay"></section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
